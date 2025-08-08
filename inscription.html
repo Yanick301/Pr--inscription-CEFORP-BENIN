@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inscription | CFORP-Bénin</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #111;
+    }
+
+    /* Header */
+    .header-section {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 70px 20px;
+    }
+    .header-section h1 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: #ffc107;
+    }
+
+    /* Formulaire */
+    .form-container {
+      max-width: 700px;
+      margin: -50px auto 40px auto;
+      background: #fff;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      position: relative;
+      z-index: 10;
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-weight: 700;
+      color: #333;
+    }
+
+    .form-control, .form-select {
+      padding-left: 40px;
+    }
+
+    .input-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #999;
+      font-size: 18px;
+    }
+
+    .form-group {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .btn-warning {
+      background: #ffc107;
+      color: #000;
+      font-weight: 600;
+      border-radius: 30px;
+      padding: 12px;
+      width: 100%;
+      font-size: 18px;
+    }
+
+    .btn-warning:hover {
+      background: #e0a800;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark shadow">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="logo.png" alt="CFORP-BÉNIN" width="50" />
+        <span class="ms-2 fw-bold text-warning">CFORP-BÉNIN</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <section class="header-section">
+    <h1>Formulaire de pré-inscription</h1>
+  </section>
+
+  <!-- Formulaire -->
+  <div class="form-container">
+    <h2>Inscrivez-vous dès maintenant</h2>
+    <form id="inscriptionForm">
+
+      <!-- Nom -->
+      <div class="form-group">
+        <i class="bi bi-person input-icon"></i>
+        <input type="text" id="nom" name="nom" class="form-control" placeholder="Nom et prénom *" required />
+      </div>
+
+      <!-- Genre -->
+      <div class="form-group">
+        <i class="bi bi-gender-ambiguous input-icon"></i>
+        <select id="genre" name="genre" class="form-select" required>
+          <option value="" disabled selected>Genre *</option>
+          <option value="Homme">Homme</option>
+          <option value="Femme">Femme</option>
+        </select>
+      </div>
+
+      <!-- Lieu naissance -->
+      <div class="form-group">
+        <i class="bi bi-geo-alt input-icon"></i>
+        <input type="text" id="lieuNaissance" name="lieuNaissance" class="form-control" placeholder="Lieu de naissance *" required />
+      </div>
+
+      <!-- Date naissance -->
+      <div class="form-group">
+        <i class="bi bi-calendar input-icon"></i>
+        <input type="date" id="dateNaissance" name="dateNaissance" class="form-control" required />
+      </div>
+
+      <!-- Téléphone -->
+      <div class="form-group">
+        <i class="bi bi-phone input-icon"></i>
+        <input type="tel" id="telephone" name="telephone" class="form-control" placeholder="Téléphone *" required />
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <i class="bi bi-envelope input-icon"></i>
+        <input type="email" id="email" name="email" class="form-control" placeholder="Email *" required />
+      </div>
+
+      <!-- Filière -->
+      <div class="form-group">
+        <i class="bi bi-journal input-icon"></i>
+        <select id="filiere" name="filiere" class="form-select" required>
+          <option value="" disabled selected>Sélectionnez une filière *</option>
+          <option value="Communication et Marketing Digital">Communication et Marketing Digital</option>
+          <option value="Installation et Maintenance des Systèmes Photovoltaïques">Installation et Maintenance des Systèmes Photovoltaïques</option>
+          <option value="Administration Réseaux Informatiques et Sécurité">Administration Réseaux Informatiques et Sécurité</option>
+          <option value="Secrétariats">Secrétariats</option>
+          <option value="Auxiliaire en Pharmacie">Auxiliaire en Pharmacie</option>
+          <option value="Délégué médical">Délégué médical</option>
+          <option value="Graphisme">Graphisme</option>
+          <option value="Hôtellerie et Restauration">Hôtellerie et Restauration</option>
+          <option value="Métier Mode vêtements (stylisme, haute couture)">Métier Mode vêtements (stylisme, haute couture)</option>
+          <option value="Esthétique Coiffure Cosmétique">Esthétique Coiffure Cosmétique</option>
+          <option value="Maintenance Audiovisuelle">Maintenance Audiovisuelle</option>
+          <option value="Installation et Maintenance Informatique">Installation et Maintenance Informatique</option>
+          <option value="Développeur Web Mobile">Développeur Web Mobile</option>
+          <option value="Peinture et Staff">Peinture et Staff</option>
+          <option value="Menuiserie Moderne">Menuiserie Moderne</option>
+          <option value="Topographie">Topographie</option>
+        </select>
+      </div>
+
+      <!-- Niveau -->
+      <div class="form-group">
+        <i class="bi bi-mortarboard input-icon"></i>
+        <select id="niveau" name="niveau" class="form-select" required>
+          <option value="" disabled selected>Niveau d'études *</option>
+          <option value="BEPC">BEPC</option>
+          <option value="BAC">BAC</option>
+          <option value="Licence">Licence</option>
+          <option value="Autre">Autre</option>
+        </select>
+      </div>
+
+      <!-- Message -->
+      <div class="form-group">
+        <i class="bi bi-chat-left-text input-icon"></i>
+        <textarea id="message" name="message" class="form-control" rows="3" placeholder="Votre message (optionnel)"></textarea>
+      </div>
+
+      <!-- Bouton -->
+      <button type="submit" class="btn btn-warning">S'inscrire</button>
+    </form>
+  </div>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("tMmXrdRJ3O_A7NudX"); // Clé publique
+    })();
+
+    // Préremplir filière depuis URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const filiereParam = urlParams.get('filiere');
+    if(filiereParam){
+      document.getElementById('filiere').value = decodeURIComponent(filiereParam);
+    }
+
+    // Envoi via EmailJS
+    document.getElementById('inscriptionForm').addEventListener('submit', function(e){
+      e.preventDefault();
+
+      emailjs.sendForm('service_xxomzcl', 'template_p39928k', this)
+      .then(() => {
+        window.location.href = "merci.html";
+      }, (error) => {
+        alert("Erreur lors de l'envoi, réessayez.");
+        console.error(error);
+      });
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
